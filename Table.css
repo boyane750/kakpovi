@@ -1,0 +1,40 @@
+table
+{
+	border: 1px solid black;
+	border-collapse: collapse;
+	font-size: 40px;
+	margin: 30px;
+	blackground-color: rgb(209,163,163);
+
+}
+td ,th
+{
+	border: 1px solid black;
+	border-collapse: collapse;
+	font-size:70px;
+}
+.IA{
+	animation:blink 0.5s infinite;
+	color: red;
+}
+@keyframes blink{
+	50%{ opacity: 0.5; }
+	50%{opacity:0;}
+	100%{opacity:1;}
+}
+.ENEAM{
+	color: blue;
+	font-weight: bold;
+}
+.IG{
+	color: rgb(109,109,237);
+}
+.EPAC{
+	border:6px double yellow;
+	writing-mode:vertical-lr;
+
+}
+.Flash{
+	writing-mode: vertical-lr;
+	transform: rotate(345deg);
+}
